@@ -7,19 +7,7 @@ Questions that needed to be answered:
 What is the differences between the ships?  
 Will we need to use inheritance?  
 Will this effect any other part of the game?  
+What are the features that each ship type will have (not found in scan, sink right away... ect)?   
 
 Confirmation (Tests to know when the User Story is completed)   
-I will know this is completed when a scan doesn't find a sneaky ship and a civilian ship is sunk right away.  
-***
-Story Number Two: Card:(“As a [user], I want [function], so that [value]”)  
-As a user I want to be able to scan for ships around a square I click on so that I can be more strategic in my fire.  
-
-Conversation: (Details that clarify the user story)  
-Questions that needed to be answered:  
-
-How will the user be notified of a positive or negative scan?  
-Will the model store the scans?  
-How will you differentiate between scan and fire?  
-
-Confirmation (Tests to know when the User Story is completed)   
-I will know this is completed when I can scan and get a correct notification.
+I will know this is completed when a civilian ship is sunk right away and the scan function does not find a sneaky ship.  
